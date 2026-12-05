@@ -1,0 +1,15 @@
+# Prevent direct access to sensitive files.
+# NOTE: seed.php is intentionally NOT in this list — the setup steps in
+# README.md require opening it once in a browser. It refuses to run a
+# second time on its own, but delete it after your one successful run
+# anyway (the README tells you to).
+<FilesMatch "^(config\.php|schema\.sql|posts_cron\.php)$">
+  Require all denied
+</FilesMatch>
+
+# Never execute PHP inside the uploads directory (defense in depth)
+<IfModule mod_php.c>
+  <Directory "uploads">
+    php_flag engine off
+  </Directory>
+</IfModule>

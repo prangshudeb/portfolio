@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Database credentials and environment files
+config.php
+.env
+.env.*
+!.env.example
+
+# Logs and backups
+*.log
+*.sql.gz
+*.dump
+backup/
+backups/
+tmp/
+cache/
+
+# SQL database files
+*.sql
+
+# Personal documents
+assets/pdfs/PrangshuDeb.pdf
+assets/pdfs/PrangshuDeb.docx
+assets/pdfs/madhyamik-marksheet.pdf
