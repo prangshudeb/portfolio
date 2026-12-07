@@ -1,4 +1,4 @@
-# Portfolio CMS — Setup Guide
+# Portfolio CMS — Setup Guide :: 
 
 Your portfolio is now a dynamic PHP + MySQL site with a full admin
 panel at `/admin` for managing every section: certifications
